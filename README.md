@@ -1,4 +1,4 @@
-# InsiderOne FE Test Automation
+# InsiderOne FE Test Automation 
 
 InsiderOne web sitesinin frontend fonksiyonlarının Cypress kullanılarak test edilmesi amacıyla oluşturulmuş kapsamlı bir FE otomasyon test projesidir.  
 
@@ -20,7 +20,7 @@ InsiderOne web sitesinin frontend fonksiyonlarının Cypress kullanılarak test 
 
 ## Test Edilen Senaryolar
 
-Bu projede aşağıdaki ödev kapsamındaki senaryolar otomasyon altına alınmıştır:
+Bu projede aşağıdaki ödev kapsamındaki senaryolar otomasyon altına alınmıştır.
 
 ### 1. InsiderOne Home Page
 - Home page’in başarıyla açıldığı doğrulanır
