@@ -61,7 +61,6 @@ Bu projede aşağıdaki ödev kapsamındaki senaryolar otomasyon altına alınm�
 
 ```bash
 git clone <repository-url>
-cd InsiderOne_FE_Automation
 npm install
 
 ## Koşum Komutları
